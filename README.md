@@ -1,5 +1,16 @@
 # Seoul Election Newsroom — 교육용 개표 Backend
 
+## 프로젝트 화면과 팀 역할
+
+아래 구현 범위는 이 저장소의 백엔드에 한정됩니다. 두 시스템의 화면과 실행 방법은 각 저장소의 README에서 확인할 수 있습니다.
+
+- [SYSTEM 1 · 개표 데이터 제공](https://github.com/p1-seoul-election/system1-data-provider#readme) — 가상 개표 진행을 제어하고 송출 상태를 확인합니다.
+- [SYSTEM 2 · 선거 뉴스룸](https://github.com/p1-seoul-election/system2-newsroom#readme) — 개표 현황을 시각화하고 시점별 기사와 뉴스 영상의 제작 흐름을 살펴봅니다.
+
+각 문서의 2절은 팀원별 역할을, 7절은 주요 기능과 실행 화면을 소개합니다. 뉴스 영상 파일은 저장소에 포함되지 않습니다.
+
+## 백엔드 구현 범위
+
 2026 서울특별시장 선거 RAG 프로젝트의 SYSTEM 1·2 Backend입니다. 현재 범위는 **교육용 MOCK 개표 생성·WebSocket 송수신·수치 검증·메모리 반영·ACK·Heartbeat**입니다. RAG·LLM·기사 생성·Frontend·DB 저장은 아직 구현하지 않았습니다.
 
 **가상 득표수는 실제 선거의 중간 개표 기록이나 공식 결과가 아닙니다.** 후보·출처 참조가 포함되어도 MOCK 숫자의 공식 근거를 뜻하지 않습니다. API Contract v0.1은 공동 확정 전 제안 상태이며, 코드 구현을 계약 합의나 사람 승인으로 간주하지 않습니다.
